@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SplitoMat</title>
+  <meta name="description" content="How SplitoMat handles your data.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="site">
+      <div class="logo">💳</div>
+      <div>
+        <div class="brand">SplitoMat</div>
+        <div class="tag">Privacy Policy</div>
+      </div>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: May 29, 2026</p>
+
+    <p>This Privacy Policy explains how <strong>SplitoMat</strong> ("we", "us", "the app") handles your information. By using SplitoMat you agree to this policy. If you don't agree, please do not use the app.</p>
+
+    <h2>1. Information we collect</h2>
+
+    <h3>Account</h3>
+    <p>When you sign in with <strong>Apple</strong> or <strong>Google</strong>, we receive your unique sign-in identifier, your display name (if provided), your email address (if you allow it) and a profile photo URL (if available).</p>
+
+    <h3>Expense and group data</h3>
+    <p>We store the groups you create or join, the participants you add, the expenses you log (title, amount, currency, date, notes, category, split rules), payment records, receipt photos you upload, and the comments you write.</p>
+
+    <h3>Receipts</h3>
+    <p>When you attach a receipt photo, the original image and any text we extract through on-device OCR are stored on our backend in your account.</p>
+
+    <h3>Device tokens</h3>
+    <p>If you grant push-notification permission, we store an Apple Push Notification token tied to your account so we can deliver invitations, settle-up reminders and expense activity alerts.</p>
+
+    <h3>Diagnostics</h3>
+    <p>We collect crash reports and basic interaction metrics through <strong>Firebase Crashlytics</strong> to keep the app stable. Crash data is anonymous and not joined to your personal account.</p>
+
+    <h2>2. What we do not collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect contacts, location, advertising identifiers, or browsing history.</li>
+      <li>We do <strong>not</strong> sell your data to third parties.</li>
+      <li>We do <strong>not</strong> use your expense data to train any model.</li>
+    </ul>
+
+    <h2>3. Where your data is stored</h2>
+    <p>Your data is stored in <strong>Google Cloud Firestore</strong> and <strong>Google Cloud Storage</strong>, both in the <code>europe-west3</code> (Frankfurt) region. Cloud Functions execute in the same region.</p>
+
+    <h2>4. Who can see your data</h2>
+    <ul>
+      <li><strong>You.</strong> Always.</li>
+      <li><strong>Members of a group you're in.</strong> They can see the participants, expenses, comments and receipts in that group.</li>
+      <li><strong>No one else.</strong> SplitoMat staff do not access your data except as strictly necessary to operate the service (e.g., investigating a crash you reported).</li>
+    </ul>
+
+    <h2>5. Third-party services</h2>
+    <table>
+      <thead>
+        <tr><th>Service</th><th>Purpose</th><th>Provider</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Firebase Auth</td><td>Sign-in with Apple / Google</td><td>Google LLC</td></tr>
+        <tr><td>Cloud Firestore</td><td>Store groups and expenses</td><td>Google LLC</td></tr>
+        <tr><td>Cloud Storage</td><td>Store receipt photos</td><td>Google LLC</td></tr>
+        <tr><td>Cloud Functions</td><td>Deliver pushes, process recurring expenses</td><td>Google LLC</td></tr>
+        <tr><td>Cloud Messaging (FCM)</td><td>Deliver push notifications</td><td>Google LLC</td></tr>
+        <tr><td>Crashlytics</td><td>Diagnostic crash reports</td><td>Google LLC</td></tr>
+        <tr><td>Apple Sign In</td><td>Authentication</td><td>Apple Inc.</td></tr>
+      </tbody>
+    </table>
+    <p>Each provider has its own privacy policy. We do not share data with these providers beyond what is technically necessary to run SplitoMat.</p>
+
+    <h2>6. Your rights</h2>
+    <p>You may at any time:</p>
+    <ul>
+      <li><strong>Export</strong> your data via Settings → Export (CSV / PDF).</li>
+      <li><strong>Delete</strong> an expense, a group, or your account. Account deletion removes your authentication record, your participant entries from groups you joined, and the groups you owned (or transfers ownership if you chose to).</li>
+      <li><strong>Request a copy</strong> of your data by emailing the support address below.</li>
+    </ul>
+    <p>If you reside in the EU/EEA, you also have the right to lodge a complaint with your local data-protection authority.</p>
+
+    <h2>7. Data retention</h2>
+    <p>We retain your data while your account is active. When you delete your account, your personal records are removed within 30 days. Anonymous crash diagnostics are retained for up to 90 days.</p>
+
+    <h2>8. Children</h2>
+    <p>SplitoMat is not directed to children under 13 (or the equivalent minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided us their data, contact us.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>We may update this policy. When we do, we'll change the "Last updated" date at the top. Material changes will be surfaced in the app on first launch after the change.</p>
+
+    <h2>10. Contact</h2>
+    <p>For privacy questions or data requests:</p>
+    <ul>
+      <li>Email: <a href="mailto:support@splitomat.app"><strong>support@splitomat.app</strong></a></li>
+    </ul>
+
+    <footer class="site">
+      <span>© 2026 SplitoMat</span>
+      <span>
+        <a href="index.html">Home</a> ·
+        <a href="terms.html">Terms</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
